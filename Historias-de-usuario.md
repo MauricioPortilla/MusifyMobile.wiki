@@ -8,3 +8,95 @@
 * La aplicación deberá solicitarle al Consumidor de música: correo electrónico, contraseña, nombre, apellido paterno y apellido materno, así como también su nombre artístico en caso de indicar que es un artista.
 * El correo electrónico no puede estar asociado a más de 1 cuenta.
 * Durante el registro, el Consumidor de música deberá especificar si es un artista (si debe ser considerado también como un Creador de contenido).
+
+***
+## HU-03: El Consumidor de música ingresa a la aplicación para buscar una canción
+### Criterios de aceptación
+* La aplicación deberá solicitarle el título de una canción.
+* La aplicación deberá mostrar las canciones cuyo título comience con el título ingresado por el Consumidor de música.
+* Las canciones obtenidas deberán mostrar el título, el nombre artístico de los artistas, el nombre del álbum y la duración.
+
+***
+## HU-04:
+### Criterios de aceptación
+
+
+***
+## HU-05:
+### Criterios de aceptación
+
+
+***
+## HU-06: El Consumidor de música ingresa a la aplicación para consultar un artista
+### Criterios de aceptación
+* La aplicación deberá mostrar los datos de cada álbum del artista (nombre, fecha de lanzamiento, discografía e imagen) y el de cada canción que compone al álbum (título y duración).
+
+***
+## HU-07:
+### Criterios de aceptación
+
+
+***
+## HU-08: El Consumidor de música ingresa a la aplicación para consultar su biblioteca propia
+### Criterios de aceptación
+* La aplicación deberá mostrar los datos de cada canción de la cuenta (título y fecha de subida).
+* La aplicación deberá permitirle al Consumidor de música agregar nuevas canciones, solicitándole seleccionar los archivos.
+* Los archivos de las canciones podrán ser únicamente formatos de audio.
+* La aplicación deberá permitirle al Consumidor de música eliminar canciones de la biblioteca.
+
+***
+## HU-09:
+### Criterios de aceptación
+
+
+***
+## HU-10:
+### Criterios de aceptación
+
+
+***
+## HU-11: El Consumidor de música ingresa a la aplicación para crear una lista de reproducción
+### Criterios de aceptación
+* La aplicación deberá solicitarle al Consumidor de música el nombre de la nueva lista de reproducción.
+
+***
+## HU-12: El Consumidor de música ingresa a la aplicación para agregar una canción a una lista de reproducción
+### Criterios de aceptación
+* La aplicación deberá mostrarle las listas de reproducción que le pertenecen al Consumidor de música.
+* La aplicación deberá solicitarle al Consumidor de música seleccionar la lista de reproducción que almacenará la canción a agregar.
+* Una canción no puede estar más de 1 vez en una lista de reproducción.
+
+***
+## HU-13:
+### Criterios de aceptación
+
+
+***
+## HU-14: El Consumidor de música ingresa a la aplicación para suscribirse
+### Criterios de aceptación
+* La aplicación deberá solicitar la confirmación de la suscripción al Consumidor de música.
+* La suscripción deberá durar 1 mes.
+* La suscripción podrá adquirirse únicamente si no se cuenta con una.
+
+***
+## HU-15: El Consumidor de música ingresa a la aplicación para agregar una canción a la cola de reproducción
+### Criterios de aceptación
+* La aplicación deberá agregar a la cola de reproducción la canción seleccionada por el Consumidor de música.
+
+***
+## HU-16: El Consumidor de música ingresa a la aplicación para generar una estación de radio
+### Criterios de aceptación
+* La aplicación deberá generar una lista de canciones que coincidan con el género de la canción seleccionada.
+* La aplicación deberá restringir generar una estación de radio de un género que ya posee estación de radio.
+
+***
+## HU-17: El Consumidor de música ingresa a la aplicación para descargar una lista de reproducción
+### Criterios de aceptación
+* La aplicación deberá restringir la descarga si el Consumidor de música no tiene una suscripción.
+* La aplicación deberá descargar solo una vez la lista de reproducción.
+
+***
+## HU-18: El Consumidor de música ingresa a la aplicación para eliminar una lista de reproducción
+### Criterios de aceptación
+* La aplicación deberá solicitar la confirmación del Consumidor de música.
+* La aplicación deberá eliminar la lista de reproducción y su relación con las canciones que le fueron agregadas.
