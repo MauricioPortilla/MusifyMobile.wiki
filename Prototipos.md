@@ -35,11 +35,15 @@
 
 ***
 ## Prototipo del CU-10: Crear álbum
-![Prototipo CU-10](https://arkanapp.com/extras/musifyprototypes/cu10.png)
+![Prototipo CU-10-1](https://arkanapp.com/extras/musifyprototypes/cu10_1.png)
+![Prototipo CU-10-2](https://arkanapp.com/extras/musifyprototypes/cu10_2.png)
 
 ***
 ## Prototipo del CU-11: Mostrar menú principal
-![Prototipo CU-11](https://arkanapp.com/extras/musifyprototypes/cu11.png)
+![Prototipo CU-11-1](https://arkanapp.com/extras/musifyprototypes/cu11_1.png)
+![Prototipo CU-11-2](https://arkanapp.com/extras/musifyprototypes/cu11_2.png)
+![Prototipo CU-11-3](https://arkanapp.com/extras/musifyprototypes/cu11_3.png)
+![Prototipo CU-11-4](https://arkanapp.com/extras/musifyprototypes/cu11_4.png)
 
 ***
 ## Prototipo del CU-12: Agregar canción a lista de reproducción
@@ -47,4 +51,5 @@
 
 ***
 ## Prototipo del CU-13: Consultar estaciones de radio
-![Prototipo CU-13](https://arkanapp.com/extras/musifyprototypes/cu13.png)
+![Prototipo CU-13-1](https://arkanapp.com/extras/musifyprototypes/cu13_1.png)
+![Prototipo CU-13-2](https://arkanapp.com/extras/musifyprototypes/cu13_2.png)
