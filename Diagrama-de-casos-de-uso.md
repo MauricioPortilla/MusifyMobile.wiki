@@ -1,0 +1,1 @@
+![Diagrama de casos de uso](https://arkanapp.com/extras/musify_usecasesdiagram.png)
