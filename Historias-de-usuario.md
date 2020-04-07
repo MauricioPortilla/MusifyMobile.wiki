@@ -17,14 +17,15 @@
 * Las canciones obtenidas deberán mostrar el título, el nombre artístico de los artistas, el nombre del álbum y la duración.
 
 ***
-## HU-04:
+## HU-04: El Consumidor de música ingresa a la aplicación para consultar la cola de reproducción
 ### Criterios de aceptación
-
+* La aplicación deberá mostrar las canciones que el Consumidor de música agregó a la cola de reproducción.
+* Las canciones mostradas deberán mostrar el título, nombre artístico del artista, el nombre del álbum y la duración.
 
 ***
-## HU-05:
+## HU-05: El Consumidor de música ingresa a la aplicación para consultar un álbum
 ### Criterios de aceptación
-
+* La aplicación deberá mostrar los datos del álbum: nombre, año de lanzamiento, discografía y nombre artístico del artista, y cada canción que compone el álbum mostrando su información: título y duración.
 
 ***
 ## HU-06: El Consumidor de música ingresa a la aplicación para consultar un artista
@@ -32,9 +33,10 @@
 * La aplicación deberá mostrar los datos de cada álbum del artista (nombre, fecha de lanzamiento, discografía e imagen) y el de cada canción que compone al álbum (título y duración).
 
 ***
-## HU-07:
+## HU-07: El Consumidor de música ingresa a la aplicación para consultar la cola de reproducción
 ### Criterios de aceptación
-
+* La aplicación deberá mostrar las canciones que el Consumidor de música reprodujo con anterioridad.
+* Las canciones mostradas deberán mostrar el título, nombre artístico del artista, el nombre del álbum y la duración.
 
 ***
 ## HU-08: El Consumidor de música ingresa a la aplicación para consultar su biblioteca propia
@@ -45,12 +47,13 @@
 * La aplicación deberá permitirle al Consumidor de música eliminar canciones de la biblioteca.
 
 ***
-## HU-09:
+## HU-09: El Consumidor de música ingresa a la aplicación para configurar el reproductor
 ### Criterios de aceptación
-
+* La aplicación permitirá al usuario elegir entre 4 configuraciones: Alta, Media, baja y Automática.
+* La aplicación mantiene por defecto la opción de Automática.
 
 ***
-## HU-10:
+## HU-10: El Creador de a ingresa a la aplicación para cre
 ### Criterios de aceptación
 
 
@@ -67,9 +70,10 @@
 * Una canción no puede estar más de 1 vez en una lista de reproducción.
 
 ***
-## HU-13:
+## HU-13: El consumidor de música ingresa a la aplicación para consultar una estación de radio
 ### Criterios de aceptación
-
+* La aplicación deberá mostrar las canciones que tienen el mismo género.
+* Las canciones mostradas deberán mostrar el título, nombre artístico del artista, el nombre del álbum y la duración.
 
 ***
 ## HU-14: El Consumidor de música ingresa a la aplicación para suscribirse
@@ -100,3 +104,9 @@
 ### Criterios de aceptación
 * La aplicación deberá solicitar la confirmación del Consumidor de música.
 * La aplicación deberá eliminar la lista de reproducción y su relación con las canciones que le fueron agregadas.
+
+***
+## HU-19: El Consumidor de música ingresa a la aplicación para eliminar una estación de radio
+### Criterios de aceptación
+* La aplicación deberá solicitar confirmación del Consumidor de música.
+* La aplicación deberá eliminar la estación de radio.
