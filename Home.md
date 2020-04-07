@@ -8,7 +8,12 @@ Este proyecto (Musify) tiene la finalidad de brindar el servicio de música por 
 ***
 ## Administración de la configuración
 * **Control de cambios**<br>
-Decidimos utilizar GitHub como herramienta de control de cambios porque aquí almacenamos también los demás repositorios del proyecto y por la facilidad y lo intuitivo que es utilizarla, además de que es la herramienta más popular para control de cambios.<br>
+Decidimos utilizar GitHub como herramienta de control de cambios porque aquí almacenamos también los demás repositorios del proyecto y por la facilidad y lo intuitivo que es utilizarla, además de que es la herramienta más popular para control de cambios. Entre las ventajas que nos aporta se encuentra: 
+Hacer seguimiento de cambios y mantener registros de revisiones. Lo que permite que se pueda regresar a versiones anteriores o compararlas.
+Permite dar seguimiento de errores, lo cual ayuda a mejorar la calidad del código al mantener el registro de errores detectados en el proyecto.
+Proporciona una estructura de búsqueda y clasificación eficiente.
+Tiene funciones como wikis, seguidores, me gusta, recursos compartidos, comentarios y feeds.
+Un visor de código que permite ver un archivo con la sintaxis del lenguaje correspondiente y también descargarlos. Además, destaca la sintaxis de más de 150 lenguajes de programación.<br>
 * **Herramienta de prototipado**<br>
 Utilizamos Pencil por la rapidez con la que se hacen prototipos y con un nivel de detalle aceptable.<br>
 * **Herramienta de desarrollo UML**<br>
