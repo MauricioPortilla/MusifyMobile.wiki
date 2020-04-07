@@ -1,0 +1,1 @@
+![Diagrama de clases](https://arkanapp.com/extras/musify_classdiagram.png)
