@@ -1,6 +1,10 @@
 ## Descripción del proyecto
 Este proyecto (Musify) tiene la finalidad de brindar el servicio de música por streaming a través de una aplicación móvil funcional para Android y iOS.
 
+**Integrantes del equipo:**
+* Cruz Portilla Mauricio
+* Romero Peña Arturo Iván
+
 ***
 ## Tipos de usuario
 En el contexto en que se basa Musify, existen 2 tipos de usuario:
