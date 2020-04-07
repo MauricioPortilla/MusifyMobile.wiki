@@ -53,9 +53,11 @@
 * La aplicación mantiene por defecto la opción de Automática.
 
 ***
-## HU-10: El Creador de a ingresa a la aplicación para cre
+## HU-10: El Creador de contenido ingresa a la aplicación para crear un álbum
 ### Criterios de aceptación
-
+* La aplicación deberá solicitarle al Creador de contenido el nombre, discografía, año de lanzamiento e imagen.
+* La aplicación deberá solicitar al Creador de contenido subir las canciones que conforman el álbum, solicitará el nombre, genero y el archivo de la canción.
+* Los archivos de las canciones podrán ser únicamente formatos de audio.
 
 ***
 ## HU-11: El Consumidor de música ingresa a la aplicación para crear una lista de reproducción
