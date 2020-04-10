@@ -14,6 +14,12 @@ Permite dar seguimiento de errores, lo cual ayuda a mejorar la calidad del códi
 Proporciona una estructura de búsqueda y clasificación eficiente.<br>
 Tiene funciones como wikis, seguidores, me gusta, recursos compartidos, comentarios y feeds.<br>
 Un visor de código que permite ver un archivo con la sintaxis del lenguaje correspondiente y también descargarlos. Además, destaca la sintaxis de más de 150 lenguajes de programación.<br>
+Es una de las herramientas más populares de control de versiones por lo que cuenta con una amplia publicación de repositorios por parte de los usuarios. Lo que hace que tenga una gran comunidad. Tiene una interfaz gráfica muy buena e intuitiva. Todo esto hace que sea elegido ante otros controladores de versiones, también populares y muy completos, como GitLab y Azure.<br>
+Permite trabajar en sistemas operativos Windows y Linux, entre otros, a diferencia de Ansible que no trabaja en Windows.<br>
+Es un sistema de control de versiones distribuido, que en comparación con uno centralizado como Subversion que genera copias de trabajo del repositorio central y estas incluyen únicamente la versión más reciente, GitHub crea copias locales del repositorio donde se trabaja directamente y estas tienen el historial de cambios completo, además de que la autorización de acceso es total y solo se necesita conectividad a la red para la sincronización.<br>
+Permite proyectos públicos y privados gratis.<br>
+Permite proyectos privados, algo que, por ejemplo, SourceForce no permite.<br>
+Para los proyectos públicos no hay límite de colaboradores, algo que muchos otros controladores de versiones hacen, pero en el caso de BitBucket tiene límite de 5.<br>
 * **Herramienta de prototipado**<br>
 Utilizamos Pencil por la rapidez con la que se hacen prototipos y con un nivel de detalle aceptable.<br>
 * **Herramienta de desarrollo UML**<br>
