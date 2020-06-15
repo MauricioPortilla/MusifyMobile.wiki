@@ -10,11 +10,11 @@
 * Durante el registro, el Consumidor de música deberá especificar si es un artista (si debe ser considerado también como un Creador de contenido).
 
 ***
-## HU-03: El Consumidor de música ingresa a la aplicación para buscar una canción
+## HU-03: El Consumidor de música ingresa a la aplicación para buscar una canción/álbum/artista
 ### Criterios de aceptación
-* La aplicación deberá solicitarle el título de una canción.
-* La aplicación deberá mostrar las canciones cuyo título comience con el título ingresado por el Consumidor de música.
-* Las canciones obtenidas deberán mostrar el título, el nombre artístico de los artistas, el nombre del álbum y la duración.
+* La aplicación deberá solicitarle el título de una canción, nombre de un álbum o nombre artístico de un artista.
+* La aplicación deberá mostrar las canciones/álbumes/artistas cuyo título/nombre/nombre artístico comience con el ingresado por el Consumidor de música.
+* Las canciones obtenidas deberán mostrar el título, el nombre artístico de los artistas, el nombre del álbum y la duración. Los álbumes obtenidos deberán mostrar el tipo, nombre, nombre artístico del artista, y año de lanzamiento. Los artistas obtenidos deberán mostrar el nombre artístico.
 
 ***
 ## HU-04: El Consumidor de música ingresa a la aplicación para consultar la cola de reproducción
@@ -42,14 +42,14 @@
 ## HU-08: El Consumidor de música ingresa a la aplicación para consultar su biblioteca propia
 ### Criterios de aceptación
 * La aplicación deberá mostrar los datos de cada canción de la cuenta (título y fecha de subida).
-* La aplicación deberá permitirle al Consumidor de música agregar nuevas canciones, solicitándole seleccionar los archivos.
+* La aplicación deberá permitirle al Consumidor de música agregar nuevas canciones, solicitándole seleccionar los archivos y verificando que no existan más de 250 canciones en la biblioteca.
 * Los archivos de las canciones podrán ser únicamente formatos de audio.
 * La aplicación deberá permitirle al Consumidor de música eliminar canciones de la biblioteca.
 
 ***
 ## HU-09: El Consumidor de música ingresa a la aplicación para configurar el reproductor
 ### Criterios de aceptación
-* La aplicación permitirá al usuario elegir entre 4 configuraciones: Alta, Media, baja y Automática.
+* La aplicación permitirá al usuario elegir entre 4 configuraciones: Alta, Media, Baja y Automática.
 * La aplicación mantiene por defecto la opción de Automática.
 
 ***
