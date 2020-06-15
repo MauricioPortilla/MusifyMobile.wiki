@@ -33,7 +33,7 @@
 * La aplicación deberá mostrar los datos de cada álbum del artista (nombre, fecha de lanzamiento, discografía e imagen) y el de cada canción que compone al álbum (título y duración).
 
 ***
-## HU-07: El Consumidor de música ingresa a la aplicación para consultar la cola de reproducción
+## HU-07: El Consumidor de música ingresa a la aplicación para consultar el historial de reproducción
 ### Criterios de aceptación
 * La aplicación deberá mostrar las canciones que el Consumidor de música reprodujo con anterioridad.
 * Las canciones mostradas deberán mostrar el título, nombre artístico del artista, el nombre del álbum y la duración.
