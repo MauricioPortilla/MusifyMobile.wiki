@@ -112,3 +112,9 @@
 ### Criterios de aceptación
 * La aplicación deberá solicitar confirmación del Consumidor de música.
 * La aplicación deberá eliminar la estación de radio.
+
+***
+## HU-20: El Consumidor de música ingresa a la aplicación para calificar positiva o negativamente una canción
+### Criterios de aceptación
+* La aplicación deberá solicitar confirmación del Consumidor de música.
+* La aplicación deberá calificar positiva o negativamente la canción.
