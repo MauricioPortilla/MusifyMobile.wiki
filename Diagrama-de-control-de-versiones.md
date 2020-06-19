@@ -1,1 +1,1 @@
-![Diagrama de casos de uso](https://drive.google.com/file/d/1OgYRIjz5uvc1eF7IvNWMV_uXJxxOjIpQ/view?usp=sharing)
+![Diagrama de control de versiones](https://drive.google.com/file/d/1OgYRIjz5uvc1eF7IvNWMV_uXJxxOjIpQ/view?usp=sharing)
