@@ -25,7 +25,7 @@ Utilizamos Pencil por la rapidez con la que se hacen prototipos y con un nivel d
 * **Herramienta de desarrollo UML**<br>
 Utilizamos Enterprise Architect porque dispone de todas las opciones para crear cualquier diagrama UML y es una herramienta con la que tenemos buena experiencia.<br>
 * **Herramienta para realizar pruebas**<br>
-Utilizaremos Katalon Studio porque permite realizar pruebas para aplicaciones de escritorio y móviles, es fácil de utilizar y es gratuita.<br>
+Utilizaremos Postman para realizar pruebas de la API REST porque es fácil de utilizar y es gratuito. Haremos pruebas unitarias de la aplicación con ayuda de Flutter Test para comprobar que la implementación funciona como debe de ser.<br>
 
 ***
 ## Tipos de usuario
