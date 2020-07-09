@@ -1,1 +1,1 @@
-![Diagrama de control de versiones](https://uvmx my.sharepoint.com/:i:/g/personal/zs17012972_estudiantes_uv_mx/EeiA9bqFt0lOlwZco2O9nGkBzABluXhGFr7uG09b0YjM2w?e=8M59OF)
+[Diagrama de control de versiones](https://uvmx my.sharepoint.com/:i:/g/personal/zs17012972_estudiantes_uv_mx/EeiA9bqFt0lOlwZco2O9nGkBzABluXhGFr7uG09b0YjM2w?e=8M59OF)
