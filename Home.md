@@ -29,7 +29,7 @@ Proporciona paridad, es decir, todas las imágenes se ejecutan igual sin importa
 Se puede crear una configuración propia y utilizarla para el despliegue.<br>
 Portabilidad a múltiples plataformas.<br>
 Proporciona aislamiento de los contenedores para que cada uno tenga sus propios recursos asignados, lo cual también proporciona seguridad al hacer que los contenedores no puedan acceder a otros.<br>
-
+Además, con el uso de Docker Compose podemos definir ejecutar múltiples aplicaciones en contenedores a través de un archivo de configuración con el que se pueden iniciar varios servicios de manera más fácil con un solo comando, creando y desplegando nuestros servicios.<br>
 * **Herramienta de prototipado**<br>
 Utilizamos Pencil por la rapidez con la que se hacen prototipos y con un nivel de detalle aceptable.<br>
 * **Herramienta de desarrollo UML**<br>
@@ -38,7 +38,6 @@ Utilizamos Enterprise Architect porque dispone de todas las opciones para crear 
 Utilizamos Postman para realizar pruebas de la API REST porque es fácil de utilizar y es gratuito. Haremos pruebas unitarias de la aplicación con ayuda de Flutter Test para comprobar que la implementación funciona como debe de ser.<br>
 * **Herramienta para documentación del proyecto**<br>
 Utilizamos OneDrive para la creación y edición, de manera colaborativa, del documento con toda la documentación del proyecto, donde se encuentran todo el proceso del desarrollo. Se utilizará esta herramienta para la documentación en un archivo de Word, ya que es muy útil para compartir archivos y llevar un control de los cambios que se realicen a un documento.<br>
-Además, con el uso de Docker Compose podemos definir ejecutar múltiples aplicaciones en contenedores a través de un archivo de configuración con el que se pueden iniciar varios servicios de manera más fácil con un solo comando, creando y desplegando nuestros servicios.<br>
 ***
 ## Tipos de usuario
 En el contexto en que se basa Musify, existen 2 tipos de usuario:
