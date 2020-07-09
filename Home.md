@@ -5,7 +5,7 @@ Este proyecto (Musify) tiene la finalidad de brindar el servicio de música por 
 * Cruz Portilla Mauricio
 * Romero Peña Arturo Iván
 
-**Documento del proyecto:**
+**Documento del proyecto:**<br>
 [Documento MusifyMobile](https://uvmx-my.sharepoint.com/:w:/g/personal/zs17013001_estudiantes_uv_mx/EQ2rJ4VHkzhKpcPGLWkKJIAB7y61kqQ5daGMtmoAjbPy8w?e=jSg40g)
 
 ***
